@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp"
+    tools:context=".MainActivity">
+
+    <!-- 标题文本 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="性能监控SDK测试"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="40dp" />
+
+    <!-- 触发卡顿按钮 -->
+    <Button
+        android:id="@+id/btn_trigger_block"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="触发卡顿（主线程睡1秒）"
+        android:textSize="18sp"
+        android:layout_marginBottom="20dp" />
+
+    <!-- 触发ANR按钮 -->
+    <Button
+        android:id="@+id/btn_trigger_anr"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="触发ANR（主线程睡10秒）"
+        android:textSize="18sp" />
+
+</LinearLayout>
